@@ -1,0 +1,18 @@
+{
+  "name": "@filium/flite-js",
+  "version": "0.1.0",
+  "description": "Byte-exact, token-saving source editor — a compiled wasm core (resilient sectioning + byte-exact splicing) plus fs. The standalone tool behind the filium-flite plugin. Runs in Node and Deno.",
+  "type": "module",
+  "publishConfig": { "access": "public" },
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "files": ["src", "wasm"],
+  "scripts": {
+    "test": "node test/smoke.mjs"
+  },
+  "keywords": ["editor", "wasm", "tokens", "llm", "agent", "filium", "flite"],
+  "license": "BUSL-1.1",
+  "engines": { "node": ">=18" }
+}

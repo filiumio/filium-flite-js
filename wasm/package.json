@@ -1,0 +1,16 @@
+{
+  "name": "flite-wasm",
+  "type": "module",
+  "description": "flite-wasm — wasm-bindgen wrapper exposing filium-flite's pure Buffer editing API to JS. Built with wasm-pack; the fs-owning host (filium-flite-js) drives it. The wasm is the substance; this crate is pure protocol glue.",
+  "version": "0.1.0",
+  "files": [
+    "flite_wasm_bg.wasm",
+    "flite_wasm.js",
+    "flite_wasm.d.ts"
+  ],
+  "main": "flite_wasm.js",
+  "types": "flite_wasm.d.ts",
+  "sideEffects": [
+    "./snippets/*"
+  ]
+}
