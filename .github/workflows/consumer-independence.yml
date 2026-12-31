@@ -1,0 +1,28 @@
+name: Consumer independence
+on:
+  pull_request:
+  merge_group:
+  push:
+    branches: [develop, main, master]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: consumer-independence-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+jobs:
+  boundary:
+    name: HCP source boundary
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '22'
+      # Standalone HCP source guard, revision 20ef44fc3970785b6c8ec92d3dceeb3497432c29.
+      # No central checkout, extra token or dependency installation.
+      - name: Check indexed code, configuration, locks and paths
+        run: node .github/hcp-source.mjs stria venturi mnemo striad striacloud
