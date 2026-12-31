@@ -1,3 +1,18 @@
+# ⚠️ FILIUM FLITE IS INTERNALLY DEPRECATED
+
+> [!CAUTION]
+> **Do not use Flite for internal work.** Use the regular Filium editor for
+> document navigation, code edits, AST operations and MCP experiments.
+> This includes read-only tasks. Do not use Flite as a fallback or extend it
+> for new integrations.
+>
+> The old recommendation to prefer Flite for targeted code edits is obsolete.
+> This internal decision does not change public package availability.
+
+---
+
+**Historical documentation for the legacy code editor follows.**
+
 # filium-flite-js
 
 Byte-exact, token-saving source editor — a compiled **wasm** core (resilient
