@@ -1,10 +1,13 @@
 # ⚠️ FILIUM FLITE IS INTERNALLY DEPRECATED
 
 > [!CAUTION]
-> **Do not use Flite for internal work.** Use the regular Filium editor for
-> document navigation, code edits, AST operations and MCP experiments.
-> This includes read-only tasks. Do not use Flite as a fallback or extend it
-> for new integrations.
+> **Use regular Filium for all internal data editing and tracking.**
+> The datom ledger preserves the provenance of each change. Verify the
+> document revision on reads and the recorded ledger event after edits.
+> Outline and Zoom alone do not establish provenance.
+>
+> **Do not use Flite** for code edits, file navigation, AST operations or
+> MCP experiments, even as a read-only fallback.
 >
 > The old recommendation to prefer Flite for targeted code edits is obsolete.
 > This internal decision does not change public package availability.
